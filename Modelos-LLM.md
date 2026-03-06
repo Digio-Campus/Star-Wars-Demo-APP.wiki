@@ -31,8 +31,8 @@
 | Tipo                                     | Frontera, especializado en código    | Frontera, razonamiento/planning              |
 | Proveedor                                | OpenAI                               | Anthropic                                    |
 | Coste relativo estimado                  | Medio(x1)                          | Alto (x3)                                   |
-| Rendimiento en codificación              | Excelente, optimizado a fines de dev | Bueno, pero no especializado                 |
-| Rendimiento en planificación / reasoning | Alto, pero no top                    | Muy alto, punta en planificación             |
+| Rendimiento en codificación              | Excelente | Muy bueno pero muy caro|
+| Rendimiento en planificación / reasoning | Alto                    | Muy alto, punta en planificación             |
 | Context window                           | Amplio (~400K tokens usual)          | Muy amplio (hasta ~1M en beta) |
 | Latencia / velocidad                     | Buena                                | Más lento por coste y razonamiento           |
 | Escalabilidad                            | Alta y coste moderado                | Potente pero caro                            |
