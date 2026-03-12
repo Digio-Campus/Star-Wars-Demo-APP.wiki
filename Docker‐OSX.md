@@ -41,6 +41,11 @@ docker run -it \
     sickcodes/docker-osx:latest
 ```
 
+Si falla probablemente sea por tema de permisos de x11, con este comando se arregla:
+```bash
+xhost +local:docker
+```
+
 ## Paso 2: Crear una imagen personalizada
 Con el contenedor creado y con MacOS instalado y configurado, se puede convertir en una imagen Docker para usarla como base:
 ```bash
