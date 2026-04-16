@@ -22,7 +22,7 @@ El contenedor Docker requiere un mínimo de 150 GB de espacio libre en el SSD ho
 - Contenedor base y sistema interno (~60 GB)
 - Xcode y SDKs (~40 GB)
 - Simuladores iOS (~30 GB)
-- Android SDK y emulador (~25 GB)
+
 
 ---
 
@@ -32,7 +32,6 @@ El contenedor Docker requiere un mínimo de 150 GB de espacio libre en el SSD ho
 
 **Es posible ejecutar múltiples sub-agentes en paralelo** durante la fase de desarrollo (coding, cambios, refactoring). Dos agentes pueden trabajar simultáneamente, uno en Android y otro en iOS, cada uno en su respectivo directorio.
 
-**Límite**: No más de 2 agentes simultáneos para evitar saturación de RAM (cada agente requiere 2-4 GB para compilación).
 
 **Ventaja**: Reducción significativa del tiempo de ciclo de desarrollo.
 
