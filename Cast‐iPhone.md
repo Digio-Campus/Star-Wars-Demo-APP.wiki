@@ -2,7 +2,7 @@
 
 Esta página documenta cómo funciona el envío de contenido (casteo) desde un iPhone a un Chromecast, los protocolos que intervienen, las diferencias con AirPlay y las opciones disponibles para distintos casos de uso.
 
-## 🔍 Cómo se comunican iPhone y Chromecast
+## Cómo se comunican iPhone y Chromecast
 
 - **Descubrimiento**: el iPhone usa **mDNS (Bonjour)** para encontrar el Chromecast en la red local. El servicio publicado es `_googlecast._tcp`.
 - **Control de reproducción**: la app en el iPhone no transmite video directamente (salvo en mirroring). Envía comandos al Chromecast mediante **WebSocket** con el protocolo Cast v2 (JSON).
